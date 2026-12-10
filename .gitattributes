@@ -1,0 +1,3 @@
+# Preserve the original byte content of the research scripts.
+*.py -text
+*.R -text
